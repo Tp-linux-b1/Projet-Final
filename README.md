@@ -72,3 +72,14 @@ D'après l'historique Git :
 |--------|---------------|
 | sofiane rabhi | Contenu du site, scripts `deploy.sh` et `stats.sh`, rangement dans `site/`, `.dockerignore` |
 | drosan1811 | Création du dépôt et des premiers fichiers du site, `Dockerfile`, passage du déploiement à Docker, workflows GitHub Actions |
+
+
+## Les screenshots attendus dans le rendu
+### Déploiement réussi (`./scripts/deploy.sh`)
+![Déploiement réussi](./screenshot/deploy.png)
+
+### Statistiques (`./scripts/stats.sh`)
+![Statistiques du conteneur](./screenshot/stats.png)
+
+### Accès via le domaine local (`curl`)
+![Réponse de curl sur le domaine local](./screenshot/curl.png)
