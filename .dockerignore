@@ -1,1 +1,22 @@
- .git
+# Dépôt Git et métadonnées GitHub (inutiles dans l'image et lourds)
+.git
+.github
+.gitignore
+
+# Documentation et scripts d'administration Linux (ne doivent pas être dans le conteneur web)
+README.md
+scripts/
+
+# Fichiers Docker (inutiles une fois le build lancé)
+Dockerfile
+.dockerignore
+
+# Fichiers système et d'éditeur (macOS, Windows, VS Code)
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Fichiers temporaires et journaux locaux
+*.log
+*.tmp
