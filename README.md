@@ -71,7 +71,7 @@ D'après l'historique Git :
 | Membre | Contributions |
 |--------|---------------|
 | sofiane rabhi | Contenu du site, scripts `deploy.sh` et `stats.sh`, rangement dans `site/`, `.dockerignore` |
-| drosan1811 | Création du dépôt et des premiers fichiers du site, `Dockerfile`, passage du déploiement à Docker, workflows GitHub Actions |
+| sandro petret--racca | Création du dépôt et des premiers fichiers du site, `Dockerfile`, passage du déploiement à Docker, workflows GitHub Actions |
 
 
 ## Les screenshots attendus dans le rendu
