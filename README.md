@@ -36,7 +36,7 @@ Avec WSL, le navigateur Windows lit `C:\Windows\System32\drivers\etc\hosts` : aj
 bash scripts/deploy.sh
 ```
 
-Le site est disponible sur http://kinetix.local:8080
+Le site est disponible sur [http://kinetix.local:8080](http://localhost:8080/)
 
 ## Les scripts
 
